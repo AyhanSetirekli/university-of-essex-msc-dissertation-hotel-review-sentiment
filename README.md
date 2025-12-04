@@ -1,0 +1,2 @@
+# university-of-essex-msc-dissertation-hotel-review-sentiment
+University of Essex MSc Dissertation | Sentiment analysis on TripAdvisor hotel reviews. Compares lexical (negation-aware, adjective-focused) and TF-IDF feature extraction, then combines both. Hybrid pipeline + SVM achieves 96.15% F1, outperforming Elango &amp; Narayanan and Kasper &amp; Vela benchmarks. Code, experiments &amp; thesis included.
